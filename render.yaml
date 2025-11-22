@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: horserace-game
+    env: docker
+    plan: free
+    docker:
+      dockerfilePath: ./Dockerfile
